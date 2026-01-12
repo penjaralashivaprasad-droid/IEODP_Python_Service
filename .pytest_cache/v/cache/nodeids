@@ -1,0 +1,14 @@
+[
+  "tests/test_anomaly.py::test_anomalous_data",
+  "tests/test_anomaly.py::test_normal_data",
+  "tests/test_decision_support.py::test_decision_support_api",
+  "tests/test_health.py::test_health",
+  "tests/test_health.py::test_health_endpoint",
+  "tests/test_ingestion.py::test_ingestion_triggers_processing",
+  "tests/test_risk.py::test_high_risk",
+  "tests/test_risk.py::test_low_risk",
+  "tests/test_risk.py::test_medium_risk",
+  "tests/test_rules.py::test_high_risk",
+  "tests/test_rules.py::test_low_risk",
+  "tests/test_rules.py::test_medium_risk"
+]
