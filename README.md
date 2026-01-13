@@ -1,4 +1,4 @@
-Python Enterprise Service
+Python Service
 
 Project Overview
 Python Enterprise Service is a scalable, enterprise-grade backend application built using FastAPI.
@@ -207,10 +207,20 @@ Git and GitHub
 
 How to Run the Application
 
-Create and activate a virtual environment
+Create a virtual environment
+python -m venv venv
+Activate a virtual environment
+Windows:
+venv\Scripts\activate
 Install dependencies using requirements.txt
+pip install -r requirements.txt
 Start the application using Uvicorn
+uvicorn app.main:app --reload
+The application will start at:
+http://localhost:8000
 Access API documentation via Swagger UI
+Swagger UI (Interactive API docs):
+http://localhost:8000/docs
 
 Testing
 
